@@ -4,7 +4,7 @@ application.
 
 To execute flower.py in terminal:
 1. **Open** the terminal pressing Windows button + R and then write #cmd
-2. **Make sure you are in the directory containing flower.py.
+2. **Make** sure you are in the directory containing flower.py.
 3. Run:
    
 ```bash
